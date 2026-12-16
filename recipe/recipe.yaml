@@ -23,7 +23,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/t/typer/typer-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/t/typer/typer-${{ version }}.tar.gz
   sha256: 8189a53bb9684dc551e0b61e71904b323214884f2eb14bfe71aa859ae980d10a
 
 build:
@@ -33,7 +33,7 @@ build:
     entry_points:
       - typer = typer.cli:main
   script:
-    - ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation --check-build-dependencies
+    - ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation --disable-pip-version-check --check-build-dependencies
     - ${{ PYTHON }} -c "import os; [os.unlink(f'tests/{p}') for p in '''${{ unlink_tests }}'''.split()]"
 
 requirements:
