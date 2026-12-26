@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.29.5"
+  version: "0.30.0"
   python_check_max: "3.15"
   cov_fail_under: "80"
   unlink_tests: test_docs_cleanup.py test_prepare_release.py
@@ -24,7 +24,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/t/typer/typer-${{ version }}.tar.gz
-  sha256: 10a9806f2b03a5579ab2ebce39c5daba9c268b61b1a3e485db040ea0e1342e68
+  sha256: dd5c3eebc80950315244644a2234942f4fd468561d1b7e32ec42ac0d460031af
 
 build:
   number: 0
