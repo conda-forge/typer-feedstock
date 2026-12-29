@@ -16,6 +16,8 @@ context:
       or binary_stderr
       or ((help or enum) and (tutorial004 or tutorial003))
       or tuple_wrong_arity
+      or annotated_decimal_constraints
+      or atomic_mode_invalid_options
     )
 
 package:
